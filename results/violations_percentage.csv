@@ -1,0 +1,10 @@
+"Model","Negative_Prices_pct","Intrinsic_Value_pct","Monotonicity_K_pct","Convexity_K_pct","Monotonicity_T_pct","Any_Arbitrage_Rate","Average_Violations_per_Point","N_points"
+"MF_Unconstrained",0,0.002,0,0.307,0,0.406,0.296,2500
+"Cont_Unconstrained",0,0.001,0,0,0,0.001,0.001,2500
+"Cont_Soft_Fixed",0,0,0,0,0,0,0,2500
+"Cont_Soft_Opt",0,0,0,0,0,0,0,2500
+"Cont_Proj_var",0,0,0,0,0,0,0,2500
+"Cokriging_Proj_var",0,0,0,0.142,0,0.182,0.136,2500
+"Cont_Proj_cov",0,0,0,0,0,0,0,2500
+"Cokriging_Proj_cov",0,0,0,0.122,0,0.127,0.117,2500
+"HighFidelity",0,0,0,0.167,0,0.344,0.125,64
